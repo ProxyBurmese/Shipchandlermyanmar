@@ -1,0 +1,186 @@
+{
+  "categories": [
+    {
+      "id": "drinks",
+      "title_en": "Drinks",
+      "title_my": "အချိုရည်များ",
+      "title_ja": "飲み物",
+      "summary_en": "Coffee, tea, dry tea leaves",
+      "summary_my": "ကော်ဖီ၊ လက်ဖက်ရည်၊ လက်ဖက်ခြောက်",
+      "summary_ja": "コーヒー、紅茶、乾燥茶葉",
+      "icon": "cup",
+      "color": "c1",
+      "products": [
+        {
+          "id": "3-in-1-coffee-mix",
+          "name_en": "3-in-1 Coffee Mix",
+          "name_my": "ကော်ဖီမစ်",
+          "name_ja": "3in1 コーヒーミックス",
+          "note_en": "",
+          "note_my": "",
+          "note_ja": "",
+          "image": "images/products/coffee-mix.png"
+        },
+        {
+          "id": "burmese-tea-mix",
+          "name_en": "Burmese Tea Mix",
+          "name_my": "လက်ဖက်ရည်မစ်",
+          "name_ja": "ミャンマー ミルクティーミックス",
+          "note_en": "",
+          "note_my": "",
+          "note_ja": "",
+          "image": "images/products/tea-mix.png"
+        },
+        {
+          "id": "dry-tea-leaves",
+          "name_en": "Dry Tea Leaves",
+          "name_my": "လက်ဖက်ခြောက်",
+          "name_ja": "乾燥茶葉",
+          "note_en": "",
+          "note_my": "",
+          "note_ja": "",
+          "image": "images/products/tea-leaves.png"
+        }
+      ]
+    },
+    {
+      "id": "appetizer-foods",
+      "title_en": "Appetizer Foods",
+      "title_my": "အမြည်းစာများ",
+      "title_ja": "おつまみ・前菜",
+      "summary_en": "Tea leaf salad, fried double beans, fried and roasted fishery products",
+      "summary_my": "လက်ဖက်သုပ်၊ ပဲကြီးလှော်၊ ကြော်ထားသော နှင့် ကင်ထားသော ငါးထုတ်ကုန်များ",
+      "summary_ja": "ラペットゥ（茶葉サラダ）、揚げそら豆、揚げ・焼き魚介加工品",
+      "icon": "leaf",
+      "color": "c2",
+      "products": [
+        {
+          "id": "laphet",
+          "name_en": "Laphet (Pickled Tea Leaf)",
+          "name_my": "လက်ဖက်",
+          "name_ja": "ラペッ（発酵茶葉）",
+          "note_en": "",
+          "note_my": "",
+          "note_ja": "",
+          "image": "images/products/laphet.png"
+        },
+        {
+          "id": "fried-double-beans",
+          "name_en": "Fried Double Beans",
+          "name_my": "ပဲကြီးလှော်",
+          "name_ja": "揚げそら豆",
+          "note_en": "",
+          "note_my": "",
+          "note_ja": "",
+          "image": "images/products/fried-beans.png"
+        },
+        {
+          "id": "dried-fish-snack",
+          "name_en": "Dried Fish Snack",
+          "name_my": "ငါးခြောက်",
+          "name_ja": "干し魚スナック",
+          "note_en": "",
+          "note_my": "",
+          "note_ja": "",
+          "image": "images/products/dried-fish.png"
+        },
+        {
+          "id": "bean-flour",
+          "name_en": "Bean Flour",
+          "name_my": "ပဲမှုန့်",
+          "name_ja": "豆粉",
+          "note_en": "",
+          "note_my": "",
+          "note_ja": "",
+          "image": "images/products/bean-flour.png"
+        }
+      ]
+    },
+    {
+      "id": "sweets-and-snacks",
+      "title_en": "Sweets and Snacks",
+      "title_my": "မုန့်ချိုနှင့် မုန့်မျိုးစုံ",
+      "title_ja": "お菓子・スナック",
+      "summary_en": "",
+      "summary_my": "",
+      "summary_ja": "",
+      "icon": "candy",
+      "color": "c3",
+      "products": [
+        {
+          "id": "palm-jaggery",
+          "name_en": "Palm Jaggery",
+          "name_my": "ထန်းလျက်",
+          "name_ja": "ヤシ糖（タンニェ）",
+          "note_en": "",
+          "note_my": "",
+          "note_ja": "",
+          "image": "images/products/palm-jaggery.png"
+        },
+        {
+          "id": "assorted-burmese-sweets",
+          "name_en": "Assorted Burmese Sweets",
+          "name_my": "မုန့်ချိုမျိုးစုံ",
+          "name_ja": "ミャンマー菓子 詰め合わせ",
+          "note_en": "",
+          "note_my": "",
+          "note_ja": "",
+          "image": "images/products/desserts.png"
+        },
+        {
+          "id": "assorted-snacks",
+          "name_en": "Assorted Snacks",
+          "name_my": "မုန့်မျိုးစုံ",
+          "name_ja": "スナック各種",
+          "note_en": "",
+          "note_my": "",
+          "note_ja": "",
+          "image": "images/products/snack.png"
+        }
+      ]
+    },
+    {
+      "id": "personal-necessary-items",
+      "title_en": "Personal Necessary Items",
+      "title_my": "ကိုယ်ရေးသုံး လိုအပ်ပစ္စည်းများ",
+      "title_ja": "身の回り品",
+      "summary_en": "",
+      "summary_my": "",
+      "summary_ja": "",
+      "icon": "soap",
+      "color": "c4",
+      "products": [
+        {
+          "id": "thanaka-cream",
+          "name_en": "Thanaka Cream",
+          "name_my": "သနပ်ခါး",
+          "name_ja": "タナカクリーム",
+          "note_en": "",
+          "note_my": "",
+          "note_ja": "",
+          "image": "images/products/thanaka.png"
+        },
+        {
+          "id": "bar-soap",
+          "name_en": "Bar Soap",
+          "name_my": "ဆပ်ပြာ",
+          "name_ja": "固形石けん",
+          "note_en": "",
+          "note_my": "",
+          "note_ja": "",
+          "image": "images/products/soap.png"
+        },
+        {
+          "id": "toothpaste",
+          "name_en": "Toothpaste",
+          "name_my": "သွားတိုက်ဆေး",
+          "name_ja": "歯みがき粉",
+          "note_en": "",
+          "note_my": "",
+          "note_ja": "",
+          "image": "images/products/toothpaste.png"
+        }
+      ]
+    }
+  ]
+}
